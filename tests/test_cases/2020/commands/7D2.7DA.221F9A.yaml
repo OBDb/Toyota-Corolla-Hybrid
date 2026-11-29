@@ -1,6 +1,12 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
+    COROLLAHYBRID_HVBAT_C: 113.3
+    COROLLAHYBRID_HVBAT_V: 179
+  response: |-
+    7DA1009621F9A0E002C
+    7DA21C0046D00000000
+- expected_values:
     COROLLAHYBRID_HVBAT_C: 116.8
     COROLLAHYBRID_HVBAT_V: 179
   response: |-
