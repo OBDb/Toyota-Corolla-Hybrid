@@ -10,6 +10,9 @@ test_cases:
     COROLLAHYBRID_12V_C: 0.3663
   response: 7DA056215F78060
 - expected_values:
+    COROLLAHYBRID_12V_C: 1.49545
+  response: 7DA056215F78188
+- expected_values:
     COROLLAHYBRID_12V_C: 5.85947
   response: 7DA056215F78600
 - expected_values:

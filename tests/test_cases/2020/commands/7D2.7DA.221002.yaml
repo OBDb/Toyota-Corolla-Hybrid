@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     COROLLAHYBRID_AUX_BAT_V: 14.25448
   response: 7DA056210022DA4
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.31304
+  response: 7DA056210022DD4
