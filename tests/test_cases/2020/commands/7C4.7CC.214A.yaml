@@ -1,6 +1,9 @@
 command_id: 7C4.7CC.214A
 test_cases:
 - expected_values:
+    COROLLAHYBRID_COMP_TGT_SPD: 0
+  response: 7CC04614A0000
+- expected_values:
     COROLLAHYBRID_COMP_TGT_SPD: 1993
   response: 7CC04614A07C9
 - expected_values:
