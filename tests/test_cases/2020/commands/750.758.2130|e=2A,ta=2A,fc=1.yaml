@@ -77,6 +77,11 @@ test_cases:
     7582A10076130000000
     7582A219F0000000000
 - expected_values:
+    COROLLAHYBRID_TP_RR: 2.25862
+  response: |-
+    7582A10076130000000
+    7582A21A00000000000
+- expected_values:
     COROLLAHYBRID_TP_FR: 1.96552
   response: |-
     7582A10076130008F00
