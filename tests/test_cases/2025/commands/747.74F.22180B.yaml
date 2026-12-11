@@ -1,6 +1,9 @@
 command_id: 747.74F.22180B
 test_cases:
 - expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 40.64454
+  response: 74F0562180B3723
+- expected_values:
     COROLLAHYBRID_HYBRID_BAT_IAT_1: 46.80153
   response: 74F0562180B3A94
 - expected_values:
