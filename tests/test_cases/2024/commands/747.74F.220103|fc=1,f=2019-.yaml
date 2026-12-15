@@ -1,0 +1,6 @@
+command_id: 747.74F.220103|fc=1,f=2019-
+test_cases:
+- expected_values:
+    COROLLAHYBRID_ODO_RAW: 49280
+    COROLLAHYBRID_ODO_UNIT: KM
+  response: 74F076201030100C080
