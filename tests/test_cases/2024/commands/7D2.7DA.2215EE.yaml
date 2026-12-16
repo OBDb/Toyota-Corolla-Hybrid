@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.2215EE
+test_cases:
+- expected_values:
+    COROLLAHYBRID_12V_V_V2: 14.47858
+  response: 7DA056215EE2E10
+- expected_values:
+    COROLLAHYBRID_12V_V_V2: 14.47858
+  response: 7DA056215EE2E12
+- expected_values:
+    COROLLAHYBRID_12V_V_V2: 14.47858
+  response: 7DA056215EE2E14
+- expected_values:
+    COROLLAHYBRID_12V_V_V2: 14.47858
+  response: 7DA056215EE2E18

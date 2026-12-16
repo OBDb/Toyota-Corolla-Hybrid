@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.2210B2
+test_cases:
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 4
+  response: 7DA046210B22C
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 6
+  response: 7DA046210B22E
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 7
+  response: 7DA046210B22F
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 8
+  response: 7DA046210B230
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 9
+  response: 7DA046210B231
+- expected_values:
+    COROLLAHYBRID_INVRT_COOLANT_T: 10
+  response: 7DA046210B232

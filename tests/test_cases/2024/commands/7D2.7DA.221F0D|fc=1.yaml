@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221F0D|fc=1
+test_cases:
+- expected_values:
+    COROLLAHYBRID_VSS_V2: 0
+  response: 7DA04621F0D00
+- expected_values:
+    COROLLAHYBRID_VSS_V2: 29
+  response: 7DA04621F0D1D
+- expected_values:
+    COROLLAHYBRID_VSS_V2: 31
+  response: 7DA04621F0D1F

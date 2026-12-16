@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.221002
+test_cases:
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.35208
+  response: 7DA056210022DF4
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.36184
+  response: 7DA056210022DFC
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.36672
+  response: 7DA056210022E00
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.3716
+  response: 7DA056210022E04
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.37648
+  response: 7DA056210022E08
+- expected_values:
+    COROLLAHYBRID_AUX_BAT_V: 14.40088
+  response: 7DA056210022E1C

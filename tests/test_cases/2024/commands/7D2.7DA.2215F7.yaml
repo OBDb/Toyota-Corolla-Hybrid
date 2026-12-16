@@ -1,0 +1,26 @@
+command_id: 7D2.7DA.2215F7
+test_cases:
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.12924
+  response: 7DA056215F78128
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.18265
+  response: 7DA056215F78136
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.19028
+  response: 7DA056215F78138
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.22461
+  response: 7DA056215F78141
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.37338
+  response: 7DA056215F78168
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.46493
+  response: 7DA056215F78180
+- expected_values:
+    COROLLAHYBRID_12V_C: 1.6633
+  response: 7DA056215F781B4
+- expected_values:
+    COROLLAHYBRID_12V_C: 2.33469
+  response: 7DA056215F78264
