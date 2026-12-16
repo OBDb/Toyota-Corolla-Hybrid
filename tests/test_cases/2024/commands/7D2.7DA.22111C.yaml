@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.22111C
+test_cases:
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_OUTPUT: 21.09375
+  response: 7DA0462111C1B
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_OUTPUT: 21.875
+  response: 7DA0462111C1C
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_OUTPUT: 22.65625
+  response: 7DA0462111C1D
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_OUTPUT: 25.78125
+  response: 7DA0462111C21
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_OUTPUT: 28.125
+  response: 7DA0462111C24

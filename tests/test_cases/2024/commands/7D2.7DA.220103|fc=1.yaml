@@ -1,0 +1,6 @@
+command_id: 7D2.7DA.220103|fc=1
+test_cases:
+- expected_values:
+    COROLLAHYBRID_ODO_V2_V2_RAW: 49307
+    COROLLAHYBRID_ODO_V2_V2_UNIT: KM
+  response: 7DA076201030100C09B

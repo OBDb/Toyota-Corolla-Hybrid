@@ -1,0 +1,20 @@
+command_id: 7B3.7BB.221004
+test_cases:
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 1.5
+  response: 7BB06621004000101
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 1.5
+  response: 7BB06621004000103
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 3
+  response: 7BB06621004000205
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 3
+  response: 7BB066210040002FA
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 4.5
+  response: 7BB06621004000304
+- expected_values:
+    COROLLAHYBRID_STEERING_ANGLE: 4.5
+  response: 7BB066210040003FC

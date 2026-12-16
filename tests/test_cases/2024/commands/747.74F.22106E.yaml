@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     COROLLAHYBRID_AC_POWER_CONS_747: -12500
   response: 74F0462106E00
+- expected_values:
+    COROLLAHYBRID_AC_POWER_CONS_747: -12499.999
+  response: 74F0462106E02
+- expected_values:
+    COROLLAHYBRID_AC_POWER_CONS_747: -12499.9985
+  response: 74F0462106E03

@@ -1,0 +1,26 @@
+command_id: 7D2.7DA.221F05
+test_cases:
+- expected_values:
+    COROLLAHYBRID_COOL_T: 14
+  response: 7DA04621F0536
+- expected_values:
+    COROLLAHYBRID_COOL_T: 23
+  response: 7DA04621F053F
+- expected_values:
+    COROLLAHYBRID_COOL_T: 31
+  response: 7DA04621F0547
+- expected_values:
+    COROLLAHYBRID_COOL_T: 37
+  response: 7DA04621F054D
+- expected_values:
+    COROLLAHYBRID_COOL_T: 43
+  response: 7DA04621F0553
+- expected_values:
+    COROLLAHYBRID_COOL_T: 45
+  response: 7DA04621F0555
+- expected_values:
+    COROLLAHYBRID_COOL_T: 46
+  response: 7DA04621F0556
+- expected_values:
+    COROLLAHYBRID_COOL_T: 48
+  response: 7DA04621F0558

@@ -1,8 +1,23 @@
 command_id: 747.74F.22180B
 test_cases:
 - expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 37.31795
+  response: 74F0562180B3547
+- expected_values:
     COROLLAHYBRID_HYBRID_BAT_IAT_1: 37.51363
   response: 74F0562180B3563
+- expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 37.7163
+  response: 74F0562180B3580
+- expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 37.92596
+  response: 74F0562180B359E
+- expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 38.12164
+  response: 74F0562180B35BA
+- expected_values:
+    COROLLAHYBRID_HYBRID_BAT_IAT_1: 38.32432
+  response: 74F0562180B35D7
 - expected_values:
     COROLLAHYBRID_HYBRID_BAT_IAT_1: 54.26538
   response: 74F0562180B3EC0

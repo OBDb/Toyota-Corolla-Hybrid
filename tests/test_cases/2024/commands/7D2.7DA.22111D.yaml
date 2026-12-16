@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.22111D
+test_cases:
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_LOW_SIDE_V: 14.37408
+  response: 7DA0462111DB8
+- expected_values:
+    COROLLAHYBRID_DC_DC_CONV_LOW_SIDE_V: 14.4522
+  response: 7DA0462111DB9
