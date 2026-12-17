@@ -1,8 +1,8 @@
 command_id: 7C4.7CC.2126
 test_cases:
 - expected_values:
-    COROLLAHYBRID_ECT: 21.6
-  response: 7CC0361263A
+    COROLLAHYBRID_ECT: 17.05
+  response: 7CC0361262D
 - expected_values:
     COROLLAHYBRID_ECT: 90.55
   response: 7CC036126FF
