@@ -1,0 +1,11 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.2210AB|f=2020
+test_cases:
+- expected_values:
+    COROLLAHYBRID_BOOST_UP_T_10AB: -5
+    COROLLAHYBRID_BOOST_LOW_T_10AB: -3
+  response: 7DA056210AB2325
+- expected_values:
+    COROLLAHYBRID_BOOST_UP_T_10AB: 72
+    COROLLAHYBRID_BOOST_LOW_T_10AB: 73
+  response: 7DA056210AB7071
